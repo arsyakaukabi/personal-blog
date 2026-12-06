@@ -204,6 +204,16 @@
     .card.has-logo .logo { margin-top: -3px; }
     .card.has-logo .card-body { padding-left: 40px; }
     .grid2 { grid-template-columns: minmax(0, 1fr); }
+    /* Tabs: 3 × 2 grid instead of a horizontally scrolling row */
+    .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px 0; overflow: visible; white-space: normal; }
+    .tabs a {
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      min-height: 44px; padding: 0 4px; font-size: 15px; border-bottom: 0; border-radius: 8px;
+    }
+    .tabs a[aria-selected="true"] { background: var(--badge); }
+    .topbar { padding: 8px 0 4px; }
+    main.wrap { padding-top: 20px; }
+    .panel + .panel { margin-top: 0; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
