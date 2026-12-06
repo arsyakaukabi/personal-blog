@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohamad Arsya Kaukabi — CV</title>
+<!-- Read by build.mjs for the page footer. Update together with the content. -->
+<meta name="cv-updated" content="December 2026">
+<style>
+  @page { size: A4; margin: 22mm 30mm 25mm 20mm; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; color: #000; background: #fff;
+    font-family: "Times New Roman", Times, "Liberation Serif", serif;
+    font-size: 10.5pt; line-height: 1.32;
+  }
+  a { color: #000; text-decoration: underline; }
+  b, strong { font-weight: bold; }
+
+  /* Header */
+  header { margin-bottom: 4pt; }
+  .name { font-size: 17pt; font-variant: small-caps; letter-spacing: .02em; margin: 0; font-weight: normal; line-height: 1.15; }
+  .role { font-size: 11pt; font-variant: small-caps; margin: 1pt 0 3pt; }
+  .contact { margin: 0; font-size: 10pt; }
+
+  /* Sections */
+  h2 { font-size: 12pt; font-weight: bold; margin: 13pt 0 5pt; break-after: avoid; }
+  .keep { break-inside: avoid; }
+  .sub { font-weight: bold; font-style: italic; margin: 8pt 0 4pt; break-after: avoid; }
+
+  /* Entries: fixed date column on the left, content on the right */
+  .entry { display: grid; grid-template-columns: 26mm minmax(0, 1fr); column-gap: 4mm; margin: 0 0 6pt; }
+  /* Short entries stay whole; long entries may break between bullets, never inside one,
+     and the title line stays with the first bullet. */
+  .entry:not(:has(li:nth-child(3))) { break-inside: avoid; }
+  .body > p:first-child { break-after: avoid; }
+  .body li { break-inside: avoid; }
+  p, li { orphans: 2; widows: 2; }
+  .date { text-align: right; }
+  .date span { white-space: nowrap; }
+  .body > p { margin: 0; }
+  .hang { padding-left: 1.4em; text-indent: -1.4em; }
+  .body ul { margin: 1pt 0 0; padding-left: 1.1em; }
+  .body li { margin: 0 0 1pt; padding-left: .1em; }
+  .note { font-style: italic; }
+  .tech { margin-top: 1pt; }
+  .pub { margin: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="name">Mohamad Arsya Kaukabi</h1>
+  <p class="role">AI Engineer, Bank Rakyat Indonesia · Independent Researcher</p>
+  <p class="contact"><a href="mailto:arsyakaukabi@gmail.com">arsyakaukabi@gmail.com</a> · <a href="https://kaukabi.com">kaukabi.com</a> · <a href="https://orcid.org/0000-0003-1307-0430">ORCID 0000-0003-1307-0430</a> · <a href="https://github.com/arsyakaukabi">github.com/arsyakaukabi</a> · <a href="https://www.linkedin.com/in/arsyakaukabi">linkedin.com/in/arsyakaukabi</a></p>
+</header>
+
+<!-- 1. Research interests -->
+<section class="keep">
+  <h2>Research Interests</h2>
+  <div class="entry"><div class="date">Networks</div><div class="body"><p><b>Networks and lending decisions.</b> Estimation and decisions on partly observed networks; payment networks and spillovers between a lender's customers; allocation under capacity limits; computational methods and simulation.</p></div></div>
+  <div class="entry"><div class="date">Physics</div><div class="body"><p><b>Radiation physics and computational materials.</b> Radiation–matter interaction; cosmic-ray muons and neutrons as measurement tools; database-scale screening of inorganic crystals for photon shielding and neutron filtering; uncertainty quantification in physical models.</p></div></div>
+</section>
+
+<!-- 2. Education -->
+<section>
+  <h2>Education</h2>
+  <div class="entry"><div class="date"><span>Aug 2019 –</span> <span>Jun 2023</span></div><div class="body">
+    <p><b>Bachelor of Science in Physics</b>, Diponegoro University (UNDIP). GPA 3.82/4.00, Cum Laude</p>
+    <p>Graduated with honors (<i>Dengan Pujian</i> / Cum Laude) on 15 June 2023, completing 157 credits.</p>
+    <p class="hang">Thesis: Corrosion Behavior of NiCrAl Coatings on ASTM A516 Carbon Steel in an Ash-Waste Environment at 600 °C (<i>Perilaku Korosi NiCrAl Coating pada Baja Karbon ASTM A516 dengan Ash-Waste Environment pada Suhu 600 °C</i>)</p>
+    <p class="hang">Conducted at the Research Center for Advanced Materials, BRIN, supervised by Prof. Dr. Agus Subagio (Diponegoro University) and Hubby Izzuddin, PhD (BRIN).</p>
+    <ul>
+      <li>Synthesized NiCrAl powder by mechanical alloying (7.17 ± 3.51 µm particle size) as feedstock for high-velocity oxy-fuel (HVOF) thermal spray coating on boiler steel.</li>
+      <li>Exposed coated and uncoated steel to fly-ash and municipal-waste environments for 100 hours at 600 °C; the NiCrAl coating reduced the corrosion rate from 1.39 to 0.48 mm/year by forming protective Cr₂O₃, NiO, and Al₂O₃ oxide layers.</li>
+      <li>Characterized samples and corrosive media with XRD, SEM-EDS, XRF, PSA, and proximate-ultimate analysis, and modeled the chlorine-driven corrosion mechanism.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date">Coursework</div><div class="body">
+    <p class="hang"><b>Core physics:</b> Mechanics, Waves, Thermodynamics, Electromagnetism, Modern Physics, Modern Optics, Nuclear Physics, Statistical Physics, Quantum Physics, Mathematical Physics I–III, Calculus and Vectors</p>
+    <p class="hang"><b>Condensed matter and materials:</b> Solid State Physics, Electronic and Photonic Materials, Magnetic and Dielectric Materials, Thin Film Physics, Fundamentals of Superconductors, Wave–Matter Interaction, Mechanical Properties of Materials, Powder Technology, Materials Preparation and Characterization Lab, Materials Thermodynamics, Crystal Physics and X-Ray Diffraction, Fundamentals of Nanomaterials</p>
+    <p class="hang"><b>Electronics, instrumentation and control:</b> Basic Electronics and Lab, Electric Circuit Analysis, Microprocessors and Interfacing, Automatic Control Systems, Signals and Systems, Instrumentation, Physical Measurement Methods</p>
+    <p class="hang"><b>Computation and data:</b> Computational Physics and Lab, Simulation and Modeling, Data Processing Methods, Algorithms and Programming, Software Engineering, Research Methodology</p>
+  </div></div>
+</section>
+
+<!-- 3. Publications -->
+<section>
+  <h2>Publications and Manuscripts</h2>
+  <div class="entry"><div class="date">Peer-reviewed</div><div class="body">
+    <p class="pub"><b>M. A. Kaukabi</b>. An uncertainty budget for the open-sky muon flux in volcano muography, with application to Merapi, Indonesia. <i>Journal of Instrumentation</i> 21 (12), P12001 (2026). <a href="https://doi.org/10.1088/1748-0221/21/12/P12001">doi:10.1088/1748-0221/21/12/P12001</a></p>
+  </div></div>
+  <div class="entry"><div class="date">Preprint</div><div class="body">
+    <p class="pub"><b>M. A. Kaukabi</b> and A. Gilbran. A database-wide atlas of single-crystal filters for thermal neutron beams. <i>ChemRxiv</i> (2026). <a href="https://doi.org/10.26434/chemrxiv.15011435/v1">doi:10.26434/chemrxiv.15011435/v1</a>. Under review at <i>Journal of Applied Crystallography</i>.</p>
+  </div></div>
+  <div class="entry"><div class="date">Under review</div><div class="body">
+    <p class="pub"><b>M. A. Kaukabi</b> and O. A. Putra. The price of practical requirements on photon shielding materials at nuclear facilities: a database-scale map of inorganic crystals. Submitted to <i>Annals of Nuclear Energy</i>, October 2026.</p>
+  </div></div>
+  <div class="entry"><div class="date"></div><div class="body">
+    <p class="pub"><b>M. A. Kaukabi</b>, F. Arianto, A. Fisli, S. Prasetyo and O. A. Putra. Wolframite-type tungstates as lead-free gamma-ray shielding candidates: roles of composition, density, and octahedral geometry. Submitted to <i>Applied Radiation and Isotopes</i>, October 2026.</p>
+  </div></div>
+  <div class="entry"><div class="date">Working paper</div><div class="body">
+    <p class="pub"><b>M. A. Kaukabi</b>. Network-Aware Valuation of a Lender's Actions: Three Simulation Results on Synthetic Payment Networks. Technical note, December 2026.</p>
+  </div></div>
+</section>
+
+<!-- 4. Research experience -->
+<section>
+  <h2>Research Experience</h2>
+  <div class="entry"><div class="date"><span>2025 –</span> <span>Present</span></div><div class="body">
+    <p><b>Independent Researcher</b>, independent research alongside full-time work, Tangerang Selatan, Banten, Indonesia</p>
+    <ul>
+      <li>Computational studies in radiation physics and materials: an uncertainty budget for the open-sky muon flux in volcano muography, and database-scale screening of crystals for neutron filtering and photon shielding. One journal article, one preprint, and two manuscripts under review.</li>
+      <li>Simulation study of a bank's lending decisions on synthetic payment networks: selection of loans under a capacity limit, estimation of a network observed only through one bank's customers, and tests that separate transmission between customers from common shocks. The study uses public aggregates and simulated networks, and no bank data.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Feb 2022 –</span> <span>Nov 2022</span></div><div class="body">
+    <p class="hang"><b>Research Assistant</b>, The National Research and Innovation Agency of the Republic of Indonesia (BRIN) — Research Center for Advanced Materials, South Tangerang, Banten, Indonesia</p>
+    <ul>
+      <li>Contributed to the development of protective coatings for boiler components in the waste-to-energy (WTE) power plant industry, including undergraduate thesis research on HVOF-sprayed NiCrAl coatings.</li>
+      <li>Conducted literature reviews, material preparation, data collection, and analysis in collaboration with senior researchers.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Jun 2021 –</span> <span>Sep 2021</span></div><div class="body">
+    <p class="hang"><b>Team Leader — Copper–Chitosan Nanoparticles for Rice</b>, Student Creativity Program, Exact Sciences Research Track (PKM-RE) — Materials Physics Laboratory, Diponegoro University, Semarang, Central Java, Indonesia</p>
+    <ul>
+      <li>Project: <i>Application of Copper–Chitosan Nanoparticles for Blast Disease Resistance and Growth Enhancement in Rice (Oryza sativa L.)</i>; led a three-person team supervised by Prof. Dr. Agus Subagio.</li>
+      <li>Funded through PKM-RE, the Ministry's national competitive grant for exact-sciences student research (4,522 student proposals funded nationwide across all PKM tracks in 2021).</li>
+      <li>Synthesized copper–chitosan nanoparticles (CuChNP) by ionic gelation (chitosan in acetic acid, crosslinked with sodium tripolyphosphate, with a copper sulfate precursor), followed by pH adjustment, washing, centrifugation, and drying to powder.</li>
+      <li>Characterized the particles with XRD, SEM-EDX, FTIR, and PSA: mean particle size of 226.4 nm; diffraction peaks indexed to a monoclinic CuO-like phase, with phase identification in Match! against JCPDS reference data; FTIR bands near 634 and 604 cm⁻¹ confirming copper–chitosan binding; SEM showing agglomeration, traced to incomplete crystallization.</li>
+      <li>Tested seed coating and foliar spray at 0.01, 0.08, and 0.16% (w/v) against a control over 20 days; 0.01% gave the best growth, with shoot height of about 16 cm versus 12 cm and nearly double the fresh weight of control plants.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date">2021</div><div class="body">
+    <p class="hang"><b>Designer &amp; Prototype Builder — BEGYTER Piezoelectric Energy Harvester</b>, Diponegoro University, Semarang, Central Java, Indonesia</p>
+    <ul>
+      <li>Designed and built the prototype of BEGYTER, a piezoelectric cage floor that converts the biomechanical energy of chickens' footsteps into electricity to reduce energy costs on poultry farms, within a seven-person team.</li>
+      <li>Built the harvesting chain: an array of piezoelectric discs beneath the cage floor feeding a bridge rectifier, smoothing capacitor, and 12 V battery, with microcontroller monitoring on an LCD display and on-farm loads such as lighting and ventilation fans.</li>
+      <li>Won a Silver Medal at the World Invention and Technology Expo (WINTEX), Indonesia Inventors Day 2021, which drew 270+ projects from 23 countries.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Aug 2020 –</span> <span>Nov 2020</span></div><div class="body">
+    <p class="hang"><b>Student Researcher — TOBAT (Tank of Batik Waste)</b>, Student Creativity Program, Engineering Design Track (PKM-KC) — Diponegoro University, Semarang, Central Java, Indonesia</p>
+    <ul>
+      <li>Supervised by Prof. Dr. Muhammad Nur, DEA, in a three-person team; the 2020 PKM cycle was run entirely in virtual form because of the pandemic.</li>
+      <li>Designed a virtual prototype of an autonomous treatment unit for batik wastewater, combining micro-bubble ozonation (ozone generator with a venturi injector) with a UV-activated ZnO thin-film photocatalyst.</li>
+      <li>Responsible for the electrical and control system, a microcontroller that runs a keypad-set treatment cycle and shuts the unit down automatically when treatment ends, and for UV-Vis testing.</li>
+      <li>Specified a 36 × 36 × 36 cm unit treating 8 L per 240-minute cycle at 100 ppm ozone with a 3 × 8 cm² ZnO film, designed to bring BOD, COD, TSS, and pH within regulatory discharge standards; documented the working mechanism in a demonstration video.</li>
+      <li>Advanced to the national final, PIMNAS 33 (November 2020), as one of 625 teams from 101 universities, competing in both the oral presentation and scientific poster classes.</li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- 5. Professional experience -->
+<section>
+  <h2>Professional Experience</h2>
+  <div class="entry"><div class="date"><span>Aug 2024 –</span> <span>Present</span></div><div class="body">
+    <p class="hang"><b>Junior Manager (AI Engineer)</b>, AI Internal Product Development Team, Department of AI, PT Bank Rakyat Indonesia (Persero) Tbk, Jakarta, Indonesia</p>
+    <ul>
+      <li>Develop and maintain AI-powered enterprise applications on the BRIBrain platform, the bank's central AI hub for internal and customer-facing solutions.</li>
+      <li>Engineer end-to-end RAG pipelines, covering data ingestion, retrieval tuning, and the application layer, for enterprise search and knowledge assistants.</li>
+      <li>Design software architecture, access control, and identity integration for enterprise AI platforms in a regulated banking environment.</li>
+      <li>Implement observability, monitoring, and security tooling for AI applications in production.</li>
+      <li>Run R&amp;D on emerging approaches, including agentic AI, graph-based knowledge layers, and on-device LLMs.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Oct 2023 –</span> <span>Aug 2024</span></div><div class="body">
+    <p class="hang"><b>BRILiaN Future Leader Program — IT Track</b>, PT Bank Rakyat Indonesia (Persero) Tbk, Jakarta, Indonesia</p>
+    <ul>
+      <li>Completed an intensive 11-month leadership development program combining classroom training, cross-departmental rotations, and real-world project assignments.</li>
+      <li>Received mentorship from senior professionals and engaged in strategic bank-wide initiatives.</li>
+      <li>Conducted on-the-job training at the BRIBrain Center of Excellence as a Full Stack Developer, building AI-powered internal tools.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Jun 2023 –</span> <span>Aug 2023</span></div><div class="body">
+    <p class="hang"><b>Machine Learning Engineer (Intern)</b>, BRIBrain Center of Excellence, PT Bank Rakyat Indonesia (Persero) Tbk, Jakarta, Indonesia</p>
+    <ul>
+      <li>Worked on MLOps within the Digital Banking Development and Operation Division, instrumenting the data engineering team's ETL scripts on the Cloudera platform with structured logging.</li>
+      <li>Centralized the logs and surfaced them in Looker Studio dashboards so pipeline runs and failures could be monitored in one place.</li>
+    </ul>
+  </div></div>
+
+  <div class="keep">
+    <p class="sub">Selected projects at BRI</p>
+    <div class="entry"><div class="date"><span>2026 –</span> <span>Present</span></div><div class="body">
+      <p><b>Alia — Enterprise AI Knowledge Assistant</b>, Software Architect</p>
+      <ul>
+        <li>Authored the Software Architecture Document (SAD) for Alia (Artificial Language Intelligence Assistant), BRI's internal AI assistant for knowledge retrieval, document Q&amp;A, and content generation for employees.</li>
+      </ul>
+      <p class="tech">Tech: FastAPI, PostgreSQL, GCP, Kubernetes</p>
+    </div></div>
+  </div>
+  <div class="entry"><div class="date">2026</div><div class="body">
+    <p><b>BRIBrain for BRILink (BRIBrain-BSS)</b>, Software Engineer</p>
+    <ul>
+      <li>Build and maintain BRIBrain-BSS, an AI-driven sales pipeline platform that helps field officers for BRILink, BRI's branchless banking agent network, prioritize agent acquisition, activation, reactivation, break-even, and tier-upgrade visits.</li>
+      <li>Shipped three of four planned 2026 releases, adding MPOS pipelines, area-based filtering, pipeline sorting by fee-income gap, visit history filters, and a revised conversion formula for performance reporting.</li>
+      <li>Integrated daily ML scoring outputs for prospective agents into the application; the scoring models draw on features selected from roughly 2,970 customer banking parameters.</li>
+      <li>Delivered a three-step geospatial verification of pipeline locations (BRImo location data, device logs, and onboarding addresses), verifying about 94% of acquisition pipeline addresses.</li>
+      <li>Led socialization sessions for field officers and fed questionnaire results into subsequent releases.</li>
+    </ul>
+    <p class="tech">Tech: Go, Next.js microfrontends, MySQL, Kubernetes, Helm, Jenkins, GlitchTip</p>
+  </div></div>
+  <div class="entry"><div class="date">2026</div><div class="body">
+    <p><b>Formula WAN — Workflow AI-based Navigation</b>, AI Engineer</p>
+    <ul>
+      <li>Co-developed Formula WAN, a staged roadmap for enterprise AI at BRI: centralize fragmented knowledge and data first, build AI search on that foundation (WISE), then evolve it into agentic assistants (Alia).</li>
+      <li>Designed the agentic layer as four specialized agents coordinated by an orchestrator, grounded in the centralized knowledge base rather than built as a standalone chatbot.</li>
+      <li>Presented the roadmap on behalf of BRI at the 2nd Indonesia Operations Banking Summit (IOBS) 2026.</li>
+    </ul>
+    <p class="tech">Scope: Data centralization, AI search, multi-agent orchestration</p>
+  </div></div>
+  <div class="entry"><div class="date">2025</div><div class="body">
+    <p><b>Face Liveness Verification for e-KYC</b>, AI Engineer (Android)</p>
+    <ul>
+      <li>Built a face liveness verification prototype for digital onboarding on Android using MediaPipe, combining randomized active challenges (blink, mouth open), screen-flash detection, gesture checks, and face similarity matching, with server-side validation.</li>
+      <li>Achieved a 2.4% false rejection rate and 3.1% false acceptance rate on 1,500 samples, including spoofing attempts with printed photos, phone and monitor replays, and 2D masks.</li>
+    </ul>
+    <p class="tech">Tech: MediaPipe, Android, computer vision</p>
+  </div></div>
+  <div class="entry"><div class="date">2025</div><div class="body">
+    <p><b>Graph-Based Knowledge Lake (R&amp;D)</b>, AI Engineer</p>
+    <ul>
+      <li>Explored a graph database as a centralized knowledge layer for BRI, using Cognee to turn unstructured documents into a connected knowledge graph that multiple AI applications can share.</li>
+    </ul>
+    <p class="tech">Tech: Cognee, Neo4j, knowledge graphs</p>
+  </div></div>
+  <div class="entry"><div class="date">2025</div><div class="body">
+    <p><b>On-Device LLM for Inclusive Access (R&amp;D)</b>, AI Engineer</p>
+    <ul>
+      <li>Explored running quantized LLMs fully on-device, in the browser through WebAssembly and on Android through llama.cpp, to extend AI access to users with limited connectivity or low-end hardware.</li>
+    </ul>
+    <p class="tech">Tech: llama.cpp, WebAssembly, Android</p>
+  </div></div>
+  <div class="entry"><div class="date"><span>2024 –</span> <span>2025</span></div><div class="body">
+    <p><b>BRISMA — Audit Findings Search and RAG</b>, AI Engineer</p>
+    <ul>
+      <li>Built semantic search over BRI's internal audit findings, letting auditors find relevant findings with natural-language questions instead of manual SQL queries.</li>
+      <li>Ran retrieval experiments across embedding models (multilingual-e5-large, text-embedding-ada-002, text-multilingual-embedding-002) and chunk sizes; 32-token chunks raised top-20 accuracy from 79% to 94% on a 200-document benchmark of 1,000 queries.</li>
+      <li>Deployed multilingual-e5-large on Vertex AI in the Jakarta region with Google Vector Search to meet data residency requirements.</li>
+      <li>Designed an LLM text-to-SQL path for data that could not leave on-premise infrastructure, mapping natural-language questions to structured filters across audit fields.</li>
+      <li>Owned both sides of the RAG pipeline: document offloading from the Cloudera data platform and the BRISMA application layer.</li>
+    </ul>
+    <p class="tech">Tech: Vertex AI, Google Vector Search, multilingual-e5, Azure OpenAI, Cloudera (Hive, PySpark), MySQL, Next.js</p>
+  </div></div>
+  <div class="entry"><div class="date"><span>2024 –</span> <span>2025</span></div><div class="body">
+    <p><b>BRISmart Chatbot (iGuru)</b>, AI Engineer</p>
+    <ul>
+      <li>Built a RAG chatbot that answers employee questions about learning materials on BRISmart, BRI's learning platform.</li>
+      <li>Replaced OCR and layout-parsing pipelines with ColPali, which embeds each document page as an image so that layout, tables, and graphics are preserved; retrieved pages are passed directly to a multimodal LLM as context.</li>
+      <li>Self-hosted the ColPali embedding model and a Qdrant vector database, keeping learning materials and inference within BRI-controlled infrastructure.</li>
+    </ul>
+    <p class="tech">Tech: ColPali, Qdrant, multimodal LLMs</p>
+  </div></div>
+  <div class="entry"><div class="date">2024</div><div class="body">
+    <p class="hang"><b>Collaborative Robot for Branch Cash Handling (Proof of Concept)</b>, Robotics Engineer, BRIBrain Center of Excellence, Jakarta, Indonesia</p>
+    <ul>
+      <li>Developed a proof-of-concept collaborative robot cell to automate cash handling at bank branches, which process large volumes of small-denomination and worn banknotes by hand; the prototype was built and tested but not deployed.</li>
+      <li>Programmed an ABB GoFa CRB 15000 cobot in RAPID, integrated with a gripper, a KEYENCE vision camera, and a cash counter, to pick banknote bundles from access and storage slots, run them through the counter, and return them during deposit and withdrawal cycles.</li>
+      <li>Designed a cycle-time study that split each cycle into scanning, pick-and-count, counting, and count-and-store stages, and varied the tool center point (TCP) speed from 500 to 800 to 1,500 mm/s on two Rp100,000 bundles.</li>
+      <li>Raising the speed shortened the full two-bundle cycle by about 8% (77.5 to 71.2 s for deposits, 76.9 to 70.3 s for withdrawals), or from about 33 to 30.5 s per bundle, projecting roughly 51 minutes to process Rp1 billion in Rp100,000 notes.</li>
+      <li>Found that the remaining cycle time was dominated by fixed steps, notably the cash counter's ~8 s count (the counter has no communication interface with the robot), with further gains limited by non-adjustable components and cobot safety constraints; development then shifted to the vision system.</li>
+      <li>Built a color-based denomination classifier on the KEYENCE camera: chose a characteristic color for each denomination that rarely appears on other notes, counted matching pixels in each captured image, and assigned the denomination with the highest count; demonstrated it in deposit and withdrawal flows, distinguishing Rp10,000 from Rp50,000 and Rp20,000 from Rp100,000.</li>
+    </ul>
+    <p class="tech">Tech: ABB RAPID, collaborative robotics, KEYENCE machine vision, color-based image classification</p>
+  </div></div>
+  <div class="entry"><div class="date">2024</div><div class="body">
+    <p><b>Chat BRIBrain</b>, Frontend Engineer</p>
+    <ul>
+      <li>Developed the web frontend for Chat BRIBrain, the conversational LLM interface of the BRIBrain AI platform.</li>
+    </ul>
+    <p class="tech">Tech: Next.js</p>
+  </div></div>
+  <div class="entry"><div class="date"><span>2023 –</span> <span>2025</span></div><div class="body">
+    <p><b>WISE — Working Instruction Search Engine</b>, Full Stack Engineer</p>
+    <ul>
+      <li>Built WISE, an AI search engine that lets frontliners (customer service, tellers, security staff) find work instructions and product, promo, and program information with a single query, replacing scattered Excel files.</li>
+      <li>Cut customer complaint resolution time from about 15 minutes to under 5 minutes; usability testing scored 6 out of 7 on the Single Ease Question (86/100).</li>
+      <li>Launched to production in December 2023 after a 20-branch pilot across three Jakarta regional offices; 391 customer service staff used it within two days, growing to about 17,600 users with around 3,000 daily users.</li>
+      <li>Implemented and compared BM25, vector, and hybrid retrieval with Reciprocal Rank Fusion on Azure AI Search; hybrid search performed best across product, promo, and program knowledge.</li>
+      <li>Built the knowledge management admin, user management, and usage dashboard.</li>
+    </ul>
+    <p class="tech">Tech: Go, Azure AI Search, Azure OpenAI, Kibana APM, MinIO</p>
+  </div></div>
+  <div class="entry"><div class="date"><span>2023 –</span> <span>2024</span></div><div class="body">
+    <p><b>Content Factory — Generative AI Content Generator</b>, Frontend Engineer</p>
+    <ul>
+      <li>Built the web interface for Content Factory, a generative AI tool that lets regional and branch offices produce promotional posters and social media captions from templates without routing requests to the head office or external vendors.</li>
+      <li>Integrated GPT-3.5 for headlines and captions and Imagen 2 for poster visuals, with template management and a content approval workflow.</li>
+      <li>Usability testing scored a mean SEQ of 6.83 out of 7 for admin flows and 6.72 out of 7 for contributor flows; the business case estimated over 90% cost savings versus vendor-produced content.</li>
+    </ul>
+    <p class="tech">Tech: GPT-3.5, Imagen 2, web frontend</p>
+  </div></div>
+</section>
+
+<!-- 6. Honors and awards -->
+<section>
+  <h2>Honors and Awards</h2>
+  <div class="entry"><div class="date">Sep 2026</div><div class="body">
+    <p class="hang"><b>DIGDAYA X Hackathon 2026 — Top Finalist</b>, Bank Indonesia (Indonesia's central bank)</p>
+    <p class="note">Project: TARA (Territorial Analytics for Regional Agriculture), a regional agriculture analytics platform built on 11 data layers from 7 public data sources.</p>
+  </div></div>
+  <div class="entry"><div class="date">Apr 2026</div><div class="body">
+    <p class="hang"><b>Indonesia Operations Banking Summit 2026, Cost Effective Implementation — Platinum Award (IOBS)</b>, FKDOP (Forum Komunikasi Direktur Operasional Perbankan, the forum of Indonesian banks' operations directors)</p>
+    <p class="note">Project: Formula WAN (Workflow AI-based Navigation), a roadmap from centralized knowledge to AI search to agentic AI, representing BRI.</p>
+  </div></div>
+  <div class="entry"><div class="date">Oct 2024</div><div class="body">
+    <p class="hang"><b>Future Enterprise Awards 2024, Best in Future of Operations — Winner</b>, IDC (International Data Corporation)</p>
+    <p class="note">Project: WISE (Working Instruction Search Engine), as part of the BRI team.</p>
+  </div></div>
+  <div class="entry"><div class="date">Aug 2024</div><div class="body">
+    <p class="hang"><b>Bank Indonesia Hackathon 2024 — Top Finalist</b>, Bank Indonesia</p>
+    <p class="note">Project: BRI Score, an AI credit scoring app that predicts default risk with explainable gradient-boosted models and uses an LLM “AI Coach” to guide applicants on improving their score; built as Full Stack Developer in a four-person team.</p>
+  </div></div>
+  <div class="entry"><div class="date">Sep 2022</div><div class="body">
+    <p class="hang"><b>National Science Olympiad for University Students 2022, Physics — National Finalist (ONMIPA-PT)</b>, Balai Pengembangan Talenta Indonesia (Indonesian Talent Development Center), Ministry of Education, Culture, Research, and Technology</p>
+    <p class="note">ONMIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan Tinggi) is Indonesia's national mathematics and science olympiad for university students, with university, regional, and national selection rounds; competed in the national round at Universitas Brawijaya, 19–23 September 2022.</p>
+  </div></div>
+  <div class="entry"><div class="date">Nov 2021</div><div class="body">
+    <p class="hang"><b>World Invention and Technology Expo (WINTEX), Indonesia Inventors Day 2021 — Silver Medal</b>, INNOPA (Indonesian Invention and Innovation Promotion Association)</p>
+    <p class="note">International invention competition with 270+ projects from 23 countries. Project: BEGYTER, a piezoelectric cage floor that harvests energy from chickens' footsteps; designed and built the prototype in a seven-person team.</p>
+  </div></div>
+  <div class="entry"><div class="date">Oct 2021</div><div class="body">
+    <p class="hang"><b>National Student Research Grant 2021 — Research Grant (PKM-RE)</b>, Directorate General of Higher Education, Research, and Technology, Ministry of Education, Culture, Research, and Technology</p>
+    <p class="note">PKM (Program Kreativitas Mahasiswa) is the Ministry's national competitive grant scheme for student research and innovation; 4,522 proposals were funded nationwide across all tracks in 2021. Project: copper–chitosan nanoparticles for blast disease resistance and growth enhancement in rice; led a three-person team.</p>
+  </div></div>
+  <div class="entry"><div class="date">Sep 2021</div><div class="body">
+    <p class="hang"><b>Department Sports and Arts Week 2021, Chess — First Place (Porseni)</b>, Department of Physics, Diponegoro University</p>
+    <p class="note">Porseni (Pekan Olahraga dan Seni) is the department's student sports and arts week.</p>
+  </div></div>
+  <div class="entry"><div class="date">Jul 2021</div><div class="body">
+    <p class="hang"><b>National Science Olympiad for University Students 2021, Physics (national round) — Honourable Mention (KN-MIPA)</b>, Pusat Prestasi Nasional (National Achievement Center), Ministry of Education, Culture, Research, and Technology</p>
+    <p class="note">KN-MIPA (Kompetisi Nasional Matematika dan IPA) was the 2021 edition of ONMIPA-PT, Indonesia's national mathematics and science olympiad for university students; national round held 27–30 July 2021; one of 25 national award recipients in physics.</p>
+  </div></div>
+  <div class="entry"><div class="date">Mar 2021</div><div class="body">
+    <p class="hang"><b>Outstanding Student Selection 2021, early-year track — Second Place (Mawapres)</b>, Faculty of Science and Mathematics, Diponegoro University</p>
+    <p class="note">Mawapres (Mahasiswa Berprestasi) is Indonesia's multi-tier outstanding student selection, judged on achievements, a written innovation proposal, and English proficiency. The faculty runs a main track for senior students and an early-year track (Pemetaan) whose top finishers are prepared for the following year's main selection.</p>
+  </div></div>
+  <div class="entry"><div class="date">Nov 2020</div><div class="body">
+    <p class="hang"><b>National Student Research and Innovation Competition 2020 — Finalist (PIMNAS 33)</b>, Pusat Prestasi Nasional (National Achievement Center), Ministry of Education and Culture</p>
+    <p class="note">PIMNAS (Pekan Ilmiah Mahasiswa Nasional) is the national final of the Student Creativity Program; 625 teams from 101 universities qualified in 2020. Competed in the oral presentation and scientific poster classes with TOBAT (Tank of Batik Waste), an eco-friendly batik wastewater treatment technology using micro-bubble ozonation and a ZnO thin-film photocatalyst, developed as a virtual prototype; three-person team, engineering design track (PKM-KC).</p>
+  </div></div>
+  <div class="entry"><div class="date">May 2018</div><div class="body">
+    <p class="hang"><b>National Science Olympiad for High School Students, Mathematics (regency/city level) — Winner (OSN)</b>, Ministry of Education and Culture</p>
+    <p class="note">OSN (Olimpiade Sains Nasional) is Indonesia's tiered high-school science olympiad, running from regency/city to provincial to national level.</p>
+  </div></div>
+</section>
+
+<!-- 7. Scholarships and training -->
+<section>
+  <h2>Scholarships and Training</h2>
+  <div class="entry"><div class="date"><span>Jan 2023 –</span> <span>Oct 2023</span></div><div class="body">
+    <p class="hang"><b>BRILiaN Scholarship Program (Batch 4) — Awardee</b>, PT Bank Rakyat Indonesia (Persero) Tbk</p>
+    <ul>
+      <li>Selected for BRI's competitive nationwide scholarship and early-talent program, which provided tuition assistance, a monthly stipend, thesis funding, and a laptop, along with a direct pathway into the BRILiaN Future Leader Program.</li>
+      <li>Final project (UI/UX): designed a cross-selling product recommendation feature for BRImo, BRI's mobile banking app, shown at the end of transactions, informed by in-depth user interviews on intrusive pop-up notifications, and proposed collaborative filtering to match products to the preferences of similar users.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Feb 2022 –</span> <span>Jul 2022</span></div><div class="body">
+    <p class="hang"><b>Bangkit Academy 2022 — Machine Learning Path</b>, led by Google, Tokopedia, Gojek, &amp; Traveloka</p>
+    <ul>
+      <li>Selected as one of 1,000 participants from over 80,000 applicants nationwide by Google Indonesia.</li>
+      <li>Completed 5 months of intensive training on Google's machine learning tools and frameworks.</li>
+      <li>Led a multidisciplinary 6-person team to design, develop, and launch Co-ffee, an open-source AI application.</li>
+      <li>Earned 6 machine learning certifications through Coursera, including the TensorFlow Developer Certificate.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date">Aug 2021</div><div class="body">
+    <p class="hang"><b>Summer School Student</b>, University of Nottingham Malaysia</p>
+    <ul>
+      <li>Led a multidisciplinary 5-person team to design and develop ideas for solving the facemask shortage to combat Covid-19.</li>
+      <li>Worked on 5 project-based team activities, including facemask production, project costing, molecular simulation, and life cycle analysis.</li>
+      <li>Participated in knowledge transfer talks on 8 topics, including team building, career advice, sustainability, IoT, and keynote sessions.</li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- 8. Leadership and service -->
+<section>
+  <h2>Leadership and Service</h2>
+  <div class="entry"><div class="date"><span>Jul 2021 –</span> <span>Dec 2021</span></div><div class="body">
+    <p class="hang"><b>Teaching Assistant — Kampus Mengajar Batch 2</b>, Ministry of Education, Culture, Research, and Technology, Republic of Indonesia, Semarang, Central Java, Indonesia</p>
+    <ul>
+      <li>Taught and mentored students in underprivileged areas as part of Kampus Mengajar, the Ministry's national program that places university students in under-resourced schools for a semester.</li>
+      <li>Collaborated with local teachers to develop effective teaching strategies and educational materials.</li>
+      <li>Facilitated cultural exchange and understanding between university students and local communities, promoting mutual learning and development.</li>
+    </ul>
+  </div></div>
+  <div class="entry"><div class="date"><span>Jan 2021 –</span> <span>Nov 2021</span></div><div class="body">
+    <p class="hang"><b>Vice Chairman — Mathematics and Science Olympiad Club (UKM KOMIPA)</b>, Diponegoro University, Semarang, Central Java, Indonesia</p>
+    <ul>
+      <li>Led, as vice chairman, a university-level student activity unit (UKM) that prepares students for mathematics and science olympiads.</li>
+      <li>Rebuilt and revived the organization after several years of hiatus, recruiting over 30 new members.</li>
+      <li>Set up a talent search and training program: identified strong students across the university and prepared them through structured training before national competitions.</li>
+      <li>In 2021, club members won four national-round awards at KN-MIPA, Indonesia's national mathematics and science olympiad for university students (one bronze medal and three honourable mentions), as part of 47 achievements listed for the club that year, including competition medals, research grants, and invention awards.</li>
+      <li>Developed and submitted 6 work programs for committee approval in collaboration with officers and members.</li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- 9. Certifications -->
+<section>
+  <h2>Licenses and Certifications</h2>
+  <div class="entry"><div class="date">Jun 2026</div><div class="body"><p class="hang">Agribusiness and Sustainable Food Production Economics Specialization, University of Illinois Urbana-Champaign</p></div></div>
+  <div class="entry"><div class="date">Jan 2026</div><div class="body"><p class="hang">Philosophy, Science and Religion: Science and Philosophy, University of Edinburgh</p></div></div>
+  <div class="entry"><div class="date">Feb 2025</div><div class="body"><p class="hang">Neo4j Certified Professional, Neo4j</p></div></div>
+  <div class="entry"><div class="date">Feb 2024</div><div class="body"><p class="hang">BRILiaN Future Leader Program (BFLP) — Data Engineering Track, Hacktiv8 Indonesia</p></div></div>
+  <div class="entry"><div class="date">Nov 2022</div><div class="body"><p class="hang">Google Data Analytics Specialization, Google</p></div></div>
+  <div class="entry"><div class="date">Aug 2022</div><div class="body"><p class="hang">TensorFlow Developer Certificate, TensorFlow Certificate Program (expired Aug 2025)</p></div></div>
+  <div class="entry"><div class="date">Apr 2022</div><div class="body"><p class="hang">TensorFlow: Data and Deployment Specialization, DeepLearning.AI</p></div></div>
+  <div class="entry"><div class="date">Apr 2022</div><div class="body"><p class="hang">DeepLearning.AI TensorFlow Developer Specialization, DeepLearning.AI</p></div></div>
+  <div class="entry"><div class="date">Mar 2022</div><div class="body"><p class="hang">Mathematics for Machine Learning Specialization, Imperial College London</p></div></div>
+  <div class="entry"><div class="date">Mar 2022</div><div class="body"><p class="hang">Google IT Automation with Python Specialization, Google</p></div></div>
+</section>
+
+<!-- 10. Technical skills -->
+<section>
+  <h2>Technical Skills</h2>
+  <div class="entry"><div class="date">AI/ML, LLM</div><div class="body"><p class="hang">RAG, hybrid search (BM25, vector, Reciprocal Rank Fusion), embedding models, agentic AI, text-to-SQL, vision-language retrieval (ColPali), on-device LLMs (llama.cpp, WebAssembly), computer vision (MediaPipe), TensorFlow, gradient-boosted models, NLP, MLOps</p></div></div>
+  <div class="entry"><div class="date">Cloud, AI</div><div class="body"><p class="hang">Azure AI Search, Azure OpenAI, Google Vertex AI, Google Vector Search, Google Imagen, Amazon Bedrock, GCP</p></div></div>
+  <div class="entry"><div class="date">Backend</div><div class="body"><p class="hang">Go (microservices), Python (model inference), FastAPI, REST APIs, software architecture documentation</p></div></div>
+  <div class="entry"><div class="date">Frontend</div><div class="body"><p class="hang">Next.js (microfrontends), Flutter, Android, PWA</p></div></div>
+  <div class="entry"><div class="date">Data</div><div class="body"><p class="hang">PostgreSQL, Qdrant, MySQL, Neo4j, Cognee, SQL, Cloudera (Hive, PySpark)</p></div></div>
+  <div class="entry"><div class="date">DevOps</div><div class="body"><p class="hang">Docker, Kubernetes, Helm, Jenkins, Git, CI/CD, Kibana APM, GlitchTip, Looker Studio, MinIO</p></div></div>
+  <div class="entry"><div class="date">Robotics</div><div class="body"><p class="hang">ABB RAPID, collaborative robots, machine vision (color-based classification), cycle-time analysis, microcontroller-based control, piezoelectric energy harvesting circuits (rectification, storage), hardware prototyping</p></div></div>
+  <div class="entry"><div class="date">Materials</div><div class="body"><p class="hang">HVOF thermal spray, mechanical alloying, nanoparticle synthesis (ionic gelation), high-temperature corrosion testing, XRD (including phase identification with Match!), SEM-EDS, XRF, FTIR, UV-Vis, PSA, OriginPro</p></div></div>
+  <div class="entry"><div class="date">Other</div><div class="body"><p class="hang">UI/UX research and usability testing, data analytics, agile methodologies, technical documentation</p></div></div>
+</section>
+
+<!-- 11. Languages -->
+<section class="keep">
+  <h2>Languages</h2>
+  <div class="entry"><div class="date">Indonesian</div><div class="body"><p>Native</p></div></div>
+  <div class="entry"><div class="date">English</div><div class="body"><p class="hang">Professional working proficiency (TOEFL Prediction score 555, Diponegoro University Service English Unit, March 2023)</p></div></div>
+</section>
+
+</body>
+</html>

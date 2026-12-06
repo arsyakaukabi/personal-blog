@@ -1,0 +1,12 @@
+{
+  "name": "cv-build",
+  "private": true,
+  "type": "module",
+  "description": "Builds ../cv.pdf from cv.html with Playwright (Chromium).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
