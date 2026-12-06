@@ -212,7 +212,7 @@
 </head>
 <body>
 
-<div class="topbar"><div class="wrap"><a href="#home">Mohamad Arsya Kaukabi</a><a class="cv-btn" href="cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></div></div>
+<div class="topbar"><div class="wrap"><a href="#home">Mohamad Arsya Kaukabi</a><a class="cv-btn" href="cv.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-pdf">CV (PDF)</a></div></div>
 
 <div class="tabbar">
   <nav class="wrap" aria-label="Sections">
@@ -238,10 +238,10 @@
       <p class="role">AI Engineer at Bank Rakyat Indonesia · Independent Researcher</p>
       <p>I studied physics at Diponegoro University in Indonesia and graduated in 2023. I work as an AI engineer at Bank Rakyat Indonesia in Jakarta, where I build search and retrieval systems used across the bank. Outside work, I do independent computational research in physics.</p>
       <ul class="links">
-        <li><a href="https://orcid.org/0000-0003-1307-0430">ORCID</a></li>
-        <li><a href="https://github.com/arsyakaukabi">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/arsyakaukabi">LinkedIn</a></li>
-        <li><a href="mailto:arsyakaukabi@gmail.com">Email</a></li>
+        <li><a href="https://orcid.org/0000-0003-1307-0430" data-goatcounter-click="orcid">ORCID</a></li>
+        <li><a href="https://github.com/arsyakaukabi" data-goatcounter-click="github">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/arsyakaukabi" data-goatcounter-click="linkedin">LinkedIn</a></li>
+        <li><a href="mailto:arsyakaukabi@gmail.com" data-goatcounter-click="email">Email</a></li>
       </ul>
       <p class="email">arsyakaukabi@gmail.com</p>
     </div>
@@ -1102,7 +1102,18 @@
     });
     panels.forEach(function (p) { p.hidden = p.id !== id; });
   }
-  function route() { show(location.hash.slice(1)); window.scrollTo(0, 0); }
+  var current = null;
+  function route() {
+    var id = location.hash.slice(1);
+    if (ids.indexOf(id) < 0) id = 'home';
+    show(id);
+    window.scrollTo(0, 0);
+    // Count tab switches; the initial page view is counted by GoatCounter itself.
+    if (current !== null && id !== current) {
+      try { window.goatcounter && window.goatcounter.count({ path: '/#' + id, title: id, event: false }); } catch (e) {}
+    }
+    current = id;
+  }
 
   document.querySelector('[role="tablist"]').addEventListener('keydown', function (e) {
     var i = tabs.indexOf(document.activeElement), n = tabs.length;
@@ -1142,5 +1153,6 @@
   route();
 })();
 </script>
+<script data-goatcounter="https://arsyakaukabi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
