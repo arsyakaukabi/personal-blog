@@ -11,6 +11,24 @@
     });
   });
 
+  // Publications summary ("2 published · 1 preprint · …"), counted from the status badges on the page.
+  var pubsHead = document.querySelector('.pubs-head');
+  if (pubsHead) {
+    var parts = [['published', 'published'], ['preprint', 'preprint', 'preprints'], ['review', 'under review'], ['working', 'working paper', 'working papers']];
+    var summary = document.createElement('p');
+    summary.className = 'pub-summary';
+    parts.forEach(function (p) {
+      var n = document.querySelectorAll('.badge--' + p[0]).length;
+      if (!n) return;
+      if (summary.childNodes.length) summary.appendChild(document.createTextNode(' · '));
+      var s = document.createElement('span');
+      s.className = p[0];
+      s.innerHTML = '<b>' + n + '</b> ' + (n > 1 && p[2] ? p[2] : p[1]);
+      summary.appendChild(s);
+    });
+    if (summary.childNodes.length) pubsHead.appendChild(summary);
+  }
+
   // Print every card open, then restore the ones that were closed.
   var closed = [];
   window.addEventListener('beforeprint', function () {
