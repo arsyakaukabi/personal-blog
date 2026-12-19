@@ -1,0 +1,31 @@
+# Mohamad Arsya Kaukabi
+
+> AI engineer at Bank Rakyat Indonesia and independent researcher in computational physics (radiation physics, materials, cosmic-ray measurement, networks and lending decisions).
+
+## Pages
+
+- [Home](https://kaukabi.com/): Mohamad Arsya Kaukabi: AI engineer at Bank Rakyat Indonesia and independent researcher in computational physics.
+- [Research](https://kaukabi.com/research/): Publications by Mohamad Arsya Kaukabi on cosmic-ray muons and neutrons, crystal screening for radiation shielding and neutron filters, and lending networks.
+- [Engineering](https://kaukabi.com/engineering/): Positions held by Mohamad Arsya Kaukabi and AI engineering projects at Bank Rakyat Indonesia, from enterprise search and RAG to chatbots.
+- [Education](https://kaukabi.com/education/): Mohamad Arsya Kaukabi’s physics degree from Diponegoro University, plus scholarships, the Bangkit machine learning path and a summer school.
+- [Awards](https://kaukabi.com/awards/): Honors and awards won by Mohamad Arsya Kaukabi, including hackathon finals, banking industry awards, science olympiads and a research grant.
+- [More](https://kaukabi.com/more/): Mohamad Arsya Kaukabi’s leadership and service roles, licenses and certifications, technical skills, and languages.
+- [CV (PDF)](https://kaukabi.com/cv.pdf): Full CV with publications, research and work experience, education, awards, certifications and skills.
+
+## Publications
+
+- M. A. Kaukabi. "An uncertainty budget for the open-sky muon flux in volcano muography, with application to Merapi, Indonesia." Journal of Instrumentation 21 (12), P12001 (2026). Status: Published. DOI: https://doi.org/10.1088/1748-0221/21/12/P12001
+- M. A. Kaukabi and M. Köhli. "Large-scale assessment of cosmic-ray neutron sensing in Indonesia through simulation and data fusion: precision and detectability limits." Submitted to Geoscientific Instrumentation, Methods and Data Systems (EGU/Copernicus), 16 December 2026; manuscript egusphere-2026-8041, under editorial review. Status: Under review.
+- M. A. Kaukabi, F. Arianto, A. Fisli, S. Prasetyo and O. A. Putra. "Wolframite-type tungstates as lead-free gamma-ray shielding candidates: composition and density control in a computational screening." Applied Radiation and Isotopes 241 (2027) 113219. Status: Published. DOI: https://doi.org/10.1016/j.apradiso.2026.113219
+- M. A. Kaukabi and A. Gilbran. "A database-wide atlas of single-crystal filters for thermal neutron beams." ChemRxiv (2026). Under review at Journal of Applied Crystallography. Status: Preprint. DOI: https://doi.org/10.26434/chemrxiv.15011435/v1
+- O. A. Putra, M. A. Kaukabi, A. Prasetio, W. N. Rahman and Z. Y. Khattari. "Photon attenuation and buildup in telluromolybdate oxides tested by Monte Carlo simulation." Submitted to Materials Chemistry and Physics (Elsevier), December 2026; manuscript MATCHEMPHYS-D-26-11072, under review. Status: Under review.
+- M. A. Kaukabi and O. A. Putra. "The price of practical requirements on photon shielding materials at nuclear facilities: a database-scale map of inorganic crystals." Submitted to Annals of Nuclear Energy, October 2026. Status: Under review.
+- M. A. Kaukabi. "Network-Aware Valuation of a Lender's Actions: Three Simulation Results on Synthetic Payment Networks." Technical note, December 2026. Status: Working paper.
+
+## Contact
+
+- Email: arsya@kaukabi.com
+- ORCID: https://orcid.org/0000-0003-1307-0430
+- GitHub: https://github.com/arsyakaukabi
+- LinkedIn: https://www.linkedin.com/in/arsyakaukabi
+- CV (PDF): https://kaukabi.com/cv.pdf
