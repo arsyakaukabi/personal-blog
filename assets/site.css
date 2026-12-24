@@ -96,12 +96,13 @@ h2 { font-size: 20px; line-height: 1.3; margin: 32px 0 12px; font-weight: 600; }
   background: var(--card); border: 1px solid var(--border); border-radius: 10px;
   box-shadow: 0 1px 2px rgba(0,0,0,.04);
 }
-.card:hover { border-color: var(--border-hover); }
-.card > summary {
-  list-style: none; cursor: pointer; position: relative; padding: 16px 16px 16px 40px;
+.card:not(.card--static):hover { border-color: var(--border-hover); }
+.card > summary, .card > .card-head {
+  position: relative; padding: 16px 16px 16px 40px;
   display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 4px;
   border-radius: 10px;
 }
+.card > summary { list-style: none; cursor: pointer; }
 .card > summary::-webkit-details-marker { display: none; }
 .card > summary::before {
   content: ""; position: absolute; left: 18px; top: 23px; width: 7px; height: 7px;
@@ -118,6 +119,7 @@ h2 { font-size: 20px; line-height: 1.3; margin: 32px 0 12px; font-weight: 600; }
 }
 .card-meta { grid-column: 1; display: block; font-size: 14px; color: var(--muted); }
 .card-sum { grid-column: 1 / -1; display: block; }
+.card-sum .doi { font-size: 13px; }
 .card-body { padding: 0 16px 16px 40px; }
 .card-body ul { margin: 0; padding-left: 20px; }
 .card-body li { margin: 4px 0; }
@@ -176,7 +178,7 @@ footer { border-top: 1px solid var(--border); padding: 16px 0 32px; font-size: 1
   .intro img { width: 120px; height: 120px; }
   .intro h1 { font-size: 26px; }
   .links { justify-content: center; }
-  .card > summary { grid-template-columns: minmax(0, 1fr); }
+  .card > summary, .card > .card-head { grid-template-columns: minmax(0, 1fr); }
   .card-side { grid-column: 1; grid-row: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px; }
   .logo { width: 28px; height: 28px; }
   .card.has-logo > summary { grid-template-columns: 28px minmax(0, 1fr); }
