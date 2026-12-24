@@ -19,7 +19,7 @@
 - M. A. Kaukabi, F. Arianto, A. Fisli, S. Prasetyo and O. A. Putra. "Wolframite-type tungstates as lead-free gamma-ray shielding candidates: composition and density control in a computational screening." Applied Radiation and Isotopes 241 (2027) 113219. Status: Published. DOI: https://doi.org/10.1016/j.apradiso.2026.113219
 - M. A. Kaukabi and A. Gilbran. "A database-wide atlas of single-crystal filters for thermal neutron beams." ChemRxiv (2026). Under review at Journal of Applied Crystallography. Status: Preprint. DOI: https://doi.org/10.26434/chemrxiv.15011435/v1
 - O. A. Putra, M. A. Kaukabi, A. Prasetio, W. N. Rahman and Z. Y. Khattari. "Photon attenuation and buildup in telluromolybdate oxides tested by Monte Carlo simulation." Submitted to Materials Chemistry and Physics (Elsevier), December 2026; manuscript MATCHEMPHYS-D-26-11072, under review. Status: Under review.
-- M. A. Kaukabi and O. A. Putra. "The price of practical requirements on photon shielding materials at nuclear facilities: a database-scale map of inorganic crystals." Submitted to Annals of Nuclear Energy, October 2026. Status: Under review.
+- O. A. Putra, M. A. Kaukabi, A. Prasetio, M. Christwardana and A. Subagio. "Beyond peak energy density: A critical review of capacitive energy storage in polyimide and polyetherimide nanocomposites." Submitted to Journal of Energy Storage (Elsevier), December 2026; manuscript EST-D-26-23471, under review. Status: Under review.
 - M. A. Kaukabi. "Network-Aware Valuation of a Lender's Actions: Three Simulation Results on Synthetic Payment Networks." Technical note, December 2026. Status: Working paper.
 
 ## Contact
